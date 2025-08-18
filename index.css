@@ -1,0 +1,50 @@
+html {
+  background-color: mistyrose;
+}
+
+body {
+  color: cornflowerblue;
+  text-align: center;
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.brand {
+  font-size: xx-large;
+  font-weight: 800;
+}
+
+nav {
+  background-color: lightcyan;
+}
+
+main {
+  flex-grow: 1;
+}
+
+ul {
+  background-color: rgb(247, 196, 204);
+  list-style-type: none;
+  padding: 0ch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+blockquote {
+  background-color: lavender;
+}
+
+#photo-bar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+footer {
+  background-color: lightskyblue;
+  color: navy;
+}
